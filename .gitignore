@@ -1,0 +1,16 @@
+# Unreal Engine Ignore Pattern
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+*.opensdf
+*.opendb
+*.sdf
+*.suo
+*.sln
+*.xcodeproj
+*.xcworkspace
+*.v12.suo
+*.v11.suo
+bin/
+obj/
